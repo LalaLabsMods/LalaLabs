@@ -1,0 +1,11 @@
+{
+  "SchemaVersion": 1,
+  "Entries": [
+    {
+      "Id": "crash-0001",
+      "FileSize": 99303,
+      "Fingerprint": "b3ebaaa968bf98470d692357b9e398c1c937a3211aa10360fef16e602f4f434f",
+      "Sha256": "83292ab2f10a16bb3f6534bffbfe643a272022ad321efd2f7e87441c4c88f898"
+    }
+  ]
+}

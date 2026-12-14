@@ -1,0 +1,21 @@
+{
+  "Author": "WAHWorks",
+  "Name": "LalaLabs - Lala Emote Studio",
+  "InternalName": "LalaLabs",
+  "RepoUrl": "https://lalalabs.pages.dev/source/0.3.9.0/lalalabs-src.zip",
+  "IconUrl": "https://lalalabs.pages.dev/images/icon.png",
+  "AssemblyVersion": "0.3.9.0",
+  "Description": "Convert and adjust animation mods for Lalafell",
+  "Punchline": "Give your favourite emotes a little Lalafell magic.",
+  "Tags": [
+    "lalafell",
+    "emotes",
+    "animations",
+    "conversion",
+    "penumbra"
+  ],
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "CanUnloadAsync": false,
+  "LoadRequiredState": 0
+}

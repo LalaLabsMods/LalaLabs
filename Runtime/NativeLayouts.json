@@ -1,0 +1,494 @@
+{
+  "Version": "7.57.0.9480",
+  "CompatibleVersions": ["7.58.1.9524", "7.58.1.9550", "7.58.1.9564"],
+  "Types": {
+    "PartialAnimationPackResourceHandle": {
+      "Size": 280,
+      "Fields": {
+        "LoadStateCriticalSection": 160,
+        "AnimationCount": 216,
+        "FileSize": 40,
+        "ReadState": 168,
+        "FileSize3": 52,
+        "AnimationsPtr": 240,
+        "LastIOResult": 104,
+        "OtherState": 170,
+        "FileHandleIndex": 56,
+        "Length": 184,
+        "VirtualTable": 0,
+        "LoadState": 169,
+        "Lock": 152,
+        "Id": 16,
+        "FileType": 12,
+        "FileName": 72,
+        "Type": 8,
+        "Blob": 64,
+        "DefaultResourceHandle": 0,
+        "RefCount": 172,
+        "FileSize2": 44,
+        "Data": 176,
+        "UserData": 108,
+        "HavokAnimationContainer": 192
+      }
+    },
+    "hkaAnimatedSkeleton": {
+      "Size": 64,
+      "Fields": {
+        "MemSizeAndRefCount": 8,
+        "AnimationControls": 32,
+        "hkaAnimationControlListener": 16,
+        "hkReferencedObject": 0,
+        "ReferencePoseWeightThreshold": 56,
+        "VirtualTable": 0,
+        "NumQuantizedAnimations": 60,
+        "Skeleton": 48
+      }
+    },
+    "SkeletonHeader": {
+      "Size": 48,
+      "Fields": {
+        "LayerOffset": 8,
+        "SklbMagic": 0,
+        "ConnectBoneIndex": 16,
+        "CharacterId": 20,
+        "SklbVersion": 4,
+        "_skeletonMappers": 24,
+        "_connectBoneIds": 40,
+        "SklbOffset": 12,
+        "pad": 18
+      }
+    },
+    "AnimationController": {
+      "Size": 88,
+      "Fields": {
+        "IsInIntro": 82,
+        "hkaDefaultAnimationControlListener": 16,
+        "CurrentWeight": 84,
+        "VirtualTable": 0,
+        "RefCount": 8,
+        "IntroDurationFrames": 80,
+        "Unk48": 72,
+        "ReferencedClassBase": 0,
+        "_listeners": 24,
+        "PapResourceHandle": 64,
+        "HavokAnimatedSkeletonIndex": 83,
+        "HavokAnimationControl": 56
+      }
+    },
+    "hkQsTransformf": {
+      "Size": 48,
+      "Fields": {
+        "Rotation": 16,
+        "Scale": 32,
+        "Translation": 0
+      }
+    },
+    "hkaAnimationBinding": {
+      "Size": 88,
+      "Fields": {
+        "MemSizeAndRefCount": 8,
+        "BlendHint": 80,
+        "FloatTrackToFloatSlotIndices": 48,
+        "hkReferencedObject": 0,
+        "PartitionIndices": 64,
+        "VirtualTable": 0,
+        "OriginalSkeletonName": 16,
+        "TransformTrackToBoneIndices": 32,
+        "Animation": 24
+      }
+    },
+    "hkaAnimation": {
+      "Size": 56,
+      "Fields": {
+        "Type": 16,
+        "MemSizeAndRefCount": 8,
+        "AnnotationTracks": 40,
+        "Duration": 20,
+        "NumberOfFloatTracks": 28,
+        "hkReferencedObject": 0,
+        "ExtractedMotion": 32,
+        "VirtualTable": 0,
+        "NumberOfTransformTracks": 24
+      }
+    },
+    "PartialSkeleton": {
+      "Size": 560,
+      "Fields": {
+        "ConnectedBoneIndex": 290,
+        "ConnectedParentBoneIndex": 288,
+        "_havokAnimatedSkeletons": 312,
+        "IAnimationControllerListener": 0,
+        "SkeletonParameterResourceHandle": 392,
+        "VirtualTable": 0,
+        "_jobs": 32,
+        "AnimationControllersEasedOut": 440,
+        "SkeletonResourceHandle": 400,
+        "SkeletonParamResourceHandle": 392,
+        "AnimationControllersEasingOut": 424,
+        "_havokPoses": 328,
+        "AnimationControllers": 408,
+        "Skeleton": 360
+      }
+    },
+    "AnimationResourceHandle": {
+      "Size": 248,
+      "Fields": {
+        "_papVectors": 8,
+        "SkeletonResourceHandle": 0
+      }
+    },
+    "hkaPose": {
+      "Size": 80,
+      "Fields": {
+        "BoneFlags": 40,
+        "LocalInSync": 57,
+        "ModelInSync": 56,
+        "ModelPose": 24,
+        "Skeleton": 0,
+        "LocalPose": 8,
+        "FloatSlotValues": 64
+      }
+    },
+    "hkaDefaultAnimationControlMapperData": {
+      "Size": 72,
+      "Fields": {
+        "DstBoneToTrackIndices": 40,
+        "MemSizeAndRefCount": 8,
+        "Mapper": 16,
+        "DstTrackToBoneIndices": 56,
+        "hkReferencedObject": 0,
+        "VirtualTable": 0,
+        "SrcBoneToTrackIndices": 24
+      }
+    },
+    "hkaDefaultAnimationControl": {
+      "Size": 192,
+      "Fields": {
+        "PlaybackSpeed": 92,
+        "hkaAnimationControl": 0,
+        "Binding": 56,
+        "LocalTime": 16,
+        "OverflowCount": 96,
+        "EaseInvDuration": 144,
+        "EaseT": 148,
+        "CropEndAmountLocalTime": 160,
+        "VirtualTable": 0,
+        "CropStartAmountLocalTime": 156,
+        "Listeners": 64,
+        "EaseInCurve": 112,
+        "UnderflowCount": 100,
+        "MotionTrackWeight": 80,
+        "Mapper": 184,
+        "MemSizeAndRefCount": 8,
+        "TransformTrackWeights": 24,
+        "DefaultListeners": 168,
+        "FloatTrackWeights": 40,
+        "MaxCycles": 104,
+        "EaseOutCurve": 128,
+        "Weight": 20,
+        "MasterWeight": 88,
+        "EaseStatus": 152
+      }
+    },
+    "SkeletonResourceHandle": {
+      "Size": 400,
+      "Fields": {
+        "LoadState": 169,
+        "LoadStateCriticalSection": 160,
+        "Lock": 152,
+        "SkeletonData": 264,
+        "Data": 176,
+        "HavokLoader": 256,
+        "VirtualTable": 0,
+        "OtherState": 170,
+        "FileName": 72,
+        "FileHandleIndex": 56,
+        "RefCount": 172,
+        "UserData": 108,
+        "InverseBoneMatrix": 248,
+        "DefaultResourceHandle": 0,
+        "FileSize2": 44,
+        "Id": 16,
+        "Type": 8,
+        "SkeletonMapperDict1": 216,
+        "LastIOResult": 104,
+        "FileType": 12,
+        "Blob": 64,
+        "FileSize3": 52,
+        "FileSize": 40,
+        "Length": 184,
+        "SkeletonMapperDict2": 232,
+        "HavokSkeleton": 208,
+        "BoneCount": 200,
+        "ReadState": 168
+      }
+    },
+    "SingleAnimation": {
+      "Size": 400,
+      "Fields": {
+        "PartitionArray": 384,
+        "Type": 12,
+        "BonesOut": 368,
+        "NumFloats": 364,
+        "FrameDelta": 4,
+        "Flags": 356,
+        "FrameIndex": 0,
+        "NumChunks": 352,
+        "Chunks": 16,
+        "NumBones": 360,
+        "NumPartitions": 392,
+        "Weight": 8,
+        "FloatsOut": 376
+      }
+    },
+    "GameObject": {
+      "Size": 416,
+      "Fields": {
+        "LuaActor": 344,
+        "YalmDistanceFromPlayerZ": 150,
+        "VfxScale": 204,
+        "CameraOffsetTarget": 384,
+        "DefaultPosition": 16,
+        "HitboxRadius": 208,
+        "UpdateFlags": 155,
+        "SubKind": 145,
+        "ObjectKind": 144,
+        "FateId": 248,
+        "EventState": 112,
+        "Visibility": 151,
+        "BattleNpcSubKind": 145,
+        "ObjectIndex": 140,
+        "NameplateOffsetScaleMultiplier": 364,
+        "EventId": 244,
+        "RenderFlags": 280,
+        "DefaultRotation": 32,
+        "CameraOffset": 304,
+        "TargetStatus": 149,
+        "CurrentDistance": 148,
+        "NamePlateIconId": 272,
+        "TargetableStatus": 154,
+        "OwnerId": 136,
+        "LayoutId": 124,
+        "CurrentTargetStatus": 147,
+        "NextTargetStatus": 149,
+        "GimmickId": 128,
+        "YalmDistanceFromPlayerX": 148,
+        "Sex": 146,
+        "DrawObject": 256,
+        "SharedGroupLayoutInstance": 264,
+        "NameplateOffsetTarget": 368,
+        "Scale": 196,
+        "NameplateOffset": 288,
+        "BaseId": 132,
+        "Rotation": 192,
+        "Height": 200,
+        "VirtualTable": 0,
+        "Position": 176,
+        "NextDistance": 150,
+        "EventHandler": 352,
+        "_name": 48,
+        "DrawOffset": 224,
+        "EntityId": 120
+      }
+    },
+    "hkaSkeletonMapperData": {
+      "Size": 168,
+      "Fields": {
+        "KeepUnmappedLocal": 160,
+        "SkeletonA": 0,
+        "ExtractedMotionMapping": 112,
+        "Type": 164,
+        "ChainMappings": 80,
+        "UnmappedBones": 96,
+        "PartitionMap": 16,
+        "SkeletonB": 8,
+        "ChainMappingPartitionRanges": 48,
+        "SimpleMappings": 64,
+        "SimpleMappingPartitionRanges": 32
+      }
+    },
+    "hkaSkeletonMapper": {
+      "Size": 184,
+      "Fields": {
+        "hkReferencedObject": 0,
+        "VirtualTable": 0,
+        "Mapping": 16,
+        "MemSizeAndRefCount": 8
+      }
+    },
+    "ResourceHandle": {
+      "Size": 176,
+      "Fields": {
+        "LoadStateCriticalSection": 160,
+        "Id": 16,
+        "FileSize": 40,
+        "ReadState": 168,
+        "FileSize3": 52,
+        "RefCount": 172,
+        "LastIOResult": 104,
+        "OtherState": 170,
+        "FileHandleIndex": 56,
+        "LoadState": 169,
+        "Lock": 152,
+        "FileType": 12,
+        "FileName": 72,
+        "Type": 8,
+        "Blob": 64,
+        "VirtualTable": 0,
+        "FileSize2": 44,
+        "UserData": 108
+      }
+    },
+    "hkaSkeleton": {
+      "Size": 136,
+      "Fields": {
+        "MemSizeAndRefCount": 8,
+        "Bones": 40,
+        "hkReferencedObject": 0,
+        "FloatSlots": 88,
+        "ReferenceFloats": 72,
+        "Name": 16,
+        "VirtualTable": 0,
+        "ReferencePose": 56,
+        "ParentIndices": 24,
+        "Partitions": 120,
+        "LocalFrames": 104
+      }
+    },
+    "hkaBone": {
+      "Size": 16,
+      "Fields": {
+        "LockTranslation": 8,
+        "Name": 0
+      }
+    },
+    "hkaSampleBlendJob": {
+      "Size": 112,
+      "Fields": {
+        "NumAnimationsAllocated": 104,
+        "SampleOnly": 109,
+        "Animations": 48,
+        "BonesOut": 56,
+        "NumFloats": 92,
+        "ReferencePoseWeightThreshold": 100,
+        "NumAnims": 106,
+        "JobSubType": 0,
+        "Bones": 32,
+        "ConvertToModel": 108,
+        "ChunkBufferSize": 96,
+        "FloatsOut": 64,
+        "NumBones": 88,
+        "JobType": 1,
+        "SpuType": 2,
+        "ParentIndices": 40,
+        "JobDoneNotifier": 72,
+        "ReferenceBones": 16,
+        "ThreadAffinity": 6,
+        "UseSlerpForQuantized": 110,
+        "NumSkeletonBones": 90,
+        "ReferenceFloats": 24,
+        "Size": 4,
+        "Skeleton": 8,
+        "hkJob": 0
+      }
+    },
+    "Skeleton": {
+      "Size": 256,
+      "Fields": {
+        "LinkedListPrevious": 16,
+        "SlopeIkModule": 128,
+        "Transform": 32,
+        "Eyes2LookAtGroupIndex": 233,
+        "SkeletonResourceHandles": 88,
+        "LinkedListNext": 24,
+        "VirtualTable": 0,
+        "Owner": 184,
+        "EyesLookAtGroupIndex": 232,
+        "IsUpdatingIk": 236,
+        "PartialSkeletonCount": 80,
+        "ReferencedClassBase": 0,
+        "PartialSkeletons": 104,
+        "AttachBoneCount": 160,
+        "AttachBoneMasks": 152,
+        "AnimationResourceHandles": 96,
+        "LookAtIkModule": 112,
+        "AttachBones": 136,
+        "RefCount": 8,
+        "ChainIkModule": 120
+      }
+    },
+    "CharacterBase": {
+      "Size": 2592,
+      "Fields": {
+        "AnimationVariant": 2392,
+        "Materials": 848,
+        "Skeleton": 160,
+        "Position": 80,
+        "BonePhysicsModule": 344,
+        "RenderModelCallback": 376,
+        "TransparencyDelta": 680,
+        "PerSlotStagingArea": 776,
+        "WeatherWetness": 736,
+        "GlobalScale": 672,
+        "StateFlags": 144,
+        "EID": 856,
+        "AnimationFlags": 2384,
+        "Models": 168,
+        "MaterialAnimationSkeleton": 2368,
+        "CharacterDataCBuffer": 624,
+        "HasModelFilesInSlotLoaded": 764,
+        "ObjectFlags": 56,
+        "TargetStatus": 684,
+        "AnimationsToLoad": 872,
+        "WetnessDepth": 744,
+        "DrawObject": 0,
+        "Attach": 216,
+        "MaterialAnimationLoadInProgressBits": 2336,
+        "UnkCBuffer": 632,
+        "AnimationLoadInProgressBits": 752,
+        "HasModelInSlotLoaded": 760,
+        "ForcedWetness": 748,
+        "IMCArray": 864,
+        "MaterialAnimationPacks": 2376,
+        "AnimationLoadDoneBits": 756,
+        "FacePapHandle": 976,
+        "RenderMaterialCallback": 408,
+        "NextSiblingObject": 40,
+        "SlotCount": 156,
+        "AgeGameSecondsLooping": 2480,
+        "TempData": 768,
+        "VirtualTable": 0,
+        "ParentObject": 24,
+        "ColorTableTextures": 648,
+        "Scale": 112,
+        "Tint": 656,
+        "Flags": 136,
+        "Rotation": 96,
+        "VfxScale": 548,
+        "UnkCallback3": 440,
+        "PostBoneDeformer": 336,
+        "ModelScale": 676,
+        "OutlineFlags": 137,
+        "_skeletonAnimationContainers": 984,
+        "BoneKineDriverModule": 352,
+        "PreviousSiblingObject": 32,
+        "VfxResourceInstances": 176,
+        "SwimmingWetness": 740,
+        "ChildObject": 48
+      }
+    },
+    "hkaAnimationContainer": {
+      "Size": 96,
+      "Fields": {
+        "VirtualTable": 0,
+        "MemSizeAndRefCount": 8,
+        "Bindings": 48,
+        "hkReferencedObject": 0,
+        "Skeletons": 16,
+        "Animations": 32,
+        "Attachments": 64,
+        "Skins": 80
+      }
+    }
+  }
+}

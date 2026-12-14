@@ -1,0 +1,78 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>0.3.9.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DalamudPath Condition="'$(DalamudPath)' == ''">$(APPDATA)\XIVLauncher\addon\Hooks\dev</DalamudPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- Keep file names and line numbers without embedding the build machine's checkout path. -->
+    <Deterministic>true</Deterministic>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..'))=/_/</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="IncludedVfx.zip" LogicalName="LalaLabs.IncludedVfx.zip" />
+    <EmbeddedResource Include="..\Core\NaturalMouthReference.json" LogicalName="LalaLabs.NaturalMouthReference.json" />
+    <EmbeddedResource Include="..\Core\ReviewedWorryMotion.json" LogicalName="LalaLabs.ReviewedWorryMotion.json" />
+    <EmbeddedResource Include="..\Core\LegacyWorryProfiles.json" LogicalName="LalaLabs.LegacyWorryProfiles.json" />
+    <EmbeddedResource Include="..\Core\C0501CommonBodyReference.json" LogicalName="LalaLabs.C0501CommonBodyReference.json" />
+    <EmbeddedResource Include="..\Core\C1401BodyReference.json" LogicalName="LalaLabs.C1401BodyReference.json" />
+    <EmbeddedResource Include="AnimationSafetyList.json" LogicalName="LalaLabs.AnimationSafetyList.json" />
+    <None Update="images\icon.png" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="..\Core\LalafellGenderRoutes.json" LogicalName="LalaTrainer.LalafellGenderRoutes.json" />
+    <EmbeddedResource Include="Fonts\*.ttf" LogicalName="LalaLabs.Fonts.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="BoneNames.json" LogicalName="LalaLabs.BoneNames.json" />
+    <Compile Include="..\Runtime\PapBoneFilter.cs" Link="Shared\PapBoneFilter.cs" />
+    <Compile Include="..\Runtime\PapRotationOffsets.cs" Link="Shared\PapRotationOffsets.cs" />
+    <None Update="Fonts\Inter-OFL.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="..\Core\*.cs" Exclude="..\Core\DiagnosticReport.cs;..\Core\MapperSelection.cs;..\Core\Trainer.cs;..\Core\MismatchTrainer.cs" Link="Shared\%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\Core\YasRetargetProfiles.json" LogicalName="LalaTrainer.YasRetargetProfiles.json" />
+    <EmbeddedResource Include="..\Core\BodyRetargetReference.json" LogicalName="LalaTrainer.BodyRetargetReference.json" />
+    <EmbeddedResource Include="..\Core\NofflebonesReference.json" LogicalName="LalaLabs.NofflebonesReference.json" />
+    <EmbeddedResource Include="..\Core\NofflebonesMidlanderReference.json" LogicalName="LalaLabs.NofflebonesMidlanderReference.json" />
+    <EmbeddedResource Include="..\Runtime\NofflebonesReference.sklb" LogicalName="LalaLabs.NofflebonesReference.sklb" />
+    <EmbeddedResource Include="..\Runtime\SampledAnimationTemplate.hkx" LogicalName="LalaTrainer.SampledAnimationTemplate.hkx" />
+    <EmbeddedResource Include="..\Analysis\pap-review\skeletons\IVCS2-c0901.sklb;..\Analysis\pap-review\skeletons\IVCS2-c1001.sklb;..\Analysis\pap-review\skeletons\IVCS2-c1501.sklb;..\Analysis\pap-review\skeletons\IVCS2-c1601.sklb" LogicalName="LalaTrainer.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\Analysis\pap-review\skeletons\IVCS2-c0201.sklb" LogicalName="LalaTrainer.IVCS2-c0201.sklb" />
+    <Compile Include="..\Runtime\PapSampling.cs;..\Runtime\SampledPap.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Compile Include="..\Runtime\PapSamplingSession.cs" Link="Shared\PapSamplingSession.cs" />
+    <Compile Include="..\Runtime\NativeRead.cs" Link="Shared\NativeRead.cs" />
+    <EmbeddedResource Include="..\Runtime\NativeLayouts.json" LogicalName="LalaTrainer.NativeLayouts.json" />
+    <EmbeddedResource Include="..\Runtime\PapLoaderProof.json" LogicalName="LalaTrainer.PapLoaderProof.json" />
+    <Compile Include="..\Runtime\FaceMotionTransfer.cs;..\Runtime\FaceRetarget.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Compile Include="..\Runtime\PapExpressionAttachment.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Compile Include="..\Runtime\PapAudioMute.cs" Link="Shared\PapAudioMute.cs" />
+    <Compile Include="..\Runtime\PapSupportTimeline.cs" Link="Shared\PapSupportTimeline.cs" />
+    <EmbeddedResource Include="..\Core\PapBodyProfiles.json" LogicalName="LalaTrainer.PapBodyProfiles.json" />
+    <EmbeddedResource Include="..\Core\YasProfiles.json" LogicalName="LalaTrainer.YasProfiles.json" />
+    <Reference Include="Dalamud">
+      <HintPath>$(DalamudPath)\Dalamud.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Dalamud.Bindings.ImGui">
+      <HintPath>$(DalamudPath)\Dalamud.Bindings.ImGui.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Lumina">
+      <HintPath>$(DalamudPath)\Lumina.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Lumina.Excel">
+      <HintPath>$(DalamudPath)\Lumina.Excel.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FFXIVClientStructs">
+      <HintPath>$(DalamudPath)\FFXIVClientStructs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="InteropGenerator.Runtime">
+      <HintPath>$(DalamudPath)\InteropGenerator.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <None Update="LalaLabs.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
